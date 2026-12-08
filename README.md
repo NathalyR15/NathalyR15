@@ -22,4 +22,4 @@ Estudiante de Ingeniería en Sistemas en la Universidad Mesoamericana (cierre de
 ## 📬 Contacto
 
 - Correo: nr3882226@gmail.com
-- LinkedIn: [nathaly-reyes-03984534a](www.linkedin.com/in/nathaly-saraí-reyes-cifuentes-03984534a)
+- LinkedIn: [nathaly-saraí-reyes-cifuentes](https://www.linkedin.com/in/nathaly-sara%C3%AD-reyes-cifuentes-03984534a)
