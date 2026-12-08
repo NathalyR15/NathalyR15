@@ -1,16 +1,25 @@
-## Hi there 👋
+# Hola, soy Nathaly Reyes 👋
 
-<!--
-**NathalyR15/NathalyR15** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Estudiante de Ingeniería en Sistemas en la Universidad Mesoamericana (cierre de cursos 2026), enfocada en **desarrollo web y bases de datos**. Busco mi primera oportunidad como desarrolladora web junior.
 
-Here are some ideas to get you started:
+## 🛠️ Tecnologías
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+![React](https://img.shields.io/badge/React-7C3AED?style=for-the-badge&logo=react&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-7C3AED?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![Express](https://img.shields.io/badge/Express-7C3AED?style=for-the-badge&logo=express&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-7C3AED?style=for-the-badge&logo=postgresql&logoColor=white)
+![Prisma](https://img.shields.io/badge/Prisma-7C3AED?style=for-the-badge&logo=prisma&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-7C3AED?style=for-the-badge&logo=mysql&logoColor=white)
+![Firebase](https://img.shields.io/badge/Firebase-7C3AED?style=for-the-badge&logo=firebase&logoColor=white)
+![Flutter](https://img.shields.io/badge/Flutter-7C3AED?style=for-the-badge&logo=flutter&logoColor=white)
+![Git](https://img.shields.io/badge/Git-7C3AED?style=for-the-badge&logo=git&logoColor=white)
+
+## 📂 Proyectos
+
+- **[Sistema web El Asador]([link del repo])**: gestión de pedidos e inventario para restaurante. React, Node.js, Express, PostgreSQL y Prisma, con API REST, validaciones con Zod y pruebas con Vitest y Supertest.
+- **[ReservaCancha 2.0]([link del repo])**: sistema de reserva de canchas deportivas con Flutter, Riverpod y Firebase. Responsable de base de datos y apoyo backend.
+
+## 📬 Contacto
+
+- Correo: nr3882226@gmail.com
+- LinkedIn: [nathaly-reyes-03984534a](www.linkedin.com/in/nathaly-saraí-reyes-cifuentes-03984534a)
