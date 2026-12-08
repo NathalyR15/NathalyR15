@@ -16,8 +16,8 @@ Estudiante de Ingeniería en Sistemas en la Universidad Mesoamericana (cierre de
 
 ## 📂 Proyectos
 
-- **[Sistema web El Asador]([link del repo])**: gestión de pedidos e inventario para restaurante. React, Node.js, Express, PostgreSQL y Prisma, con API REST, validaciones con Zod y pruebas con Vitest y Supertest.
-- **[ReservaCancha 2.0]([link del repo])**: sistema de reserva de canchas deportivas con Flutter, Riverpod y Firebase. Responsable de base de datos y apoyo backend.
+- **[Sistema web El Asador](https://github.com/DouGMV/el-asador.git)**: gestión de pedidos e inventario para restaurante. React, Node.js, Express, PostgreSQL y Prisma, con API REST, validaciones con Zod y pruebas con Vitest y Supertest.
+- **[ReservaCancha 2.0](https://github.com/DouGMV/pdm2026e-equipo-7-reservacancha-2.0.git)**: sistema de reserva de canchas deportivas con Flutter, Riverpod y Firebase. Responsable de base de datos y apoyo backend.
 
 ## 📬 Contacto
 
